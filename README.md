@@ -1,1 +1,2 @@
-# secure-fullstack-app
+# Secure Full-Stack Web Application: Deployment, Network Analysis and Troubleshooting
+This project is a secure three-tier student registration portal, built to study the network it runs on. A React frontend is served by Nginx on one Ubuntu virtual machine, which forwards API requests over HTTPS to a FastAPI backend on a second machine. The backend handles authentication, password hashing and field encryption, and it alone talks to a database bound to localhost. The project also covers IP addressing, name resolution, TLS, UFW firewall rules, and a Docker redeployment compared against the VM setup. Finally, deliberate faults are introduced and diagnosed layer by layer.
