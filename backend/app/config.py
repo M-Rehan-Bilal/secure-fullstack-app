@@ -15,15 +15,11 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    # Defaults allow immediate local testing without manual config
-    database_url: str = "sqlite:///./student_portal.db"
-    jwt_secret: str = Field(
-        default="4efa967de295dde41b37fd3bd74560752b2d7ca993e19ec6fea5e37ff14006d1",
-        min_length=32,
-    )
+    database_url: str
+    jwt_secret: str = Field(min_length=32)
     jwt_expire_minutes: int = 60
-    encryption_key: str = "mfkLqCGM6H7eHcqfTCW7ago6oiw+XngGGsLULaQry7A="
-    cookie_secure: bool = False
+    encryption_key: str
+    cookie_secure: bool = True
     lab_ip: str = "127.0.0.1"
 
 
